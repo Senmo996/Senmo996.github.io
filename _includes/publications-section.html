@@ -7,20 +7,51 @@
   <button type="button" data-publication-filter="first" aria-pressed="false">First Author <span data-filter-count="first"></span></button>
 </div>
 {% assign publications = site.publications | sort: 'date' | reverse %}
-<section class="publications__section" aria-labelledby="published-papers">
-<h3 class="publications__heading" id="published-papers">Published Papers</h3>
-{% for post in publications %}
-  {% unless post.status == 'preprint' %}
-    {% include publication-card.html %}
+{% capture publication_years %}{% for post in publications %}{{ post.date | date: '%Y' }}|{% endfor %}{% endcapture %}
+{% assign publication_years = publication_years | split: '|' | uniq %}
+{% assign publication_groups = 'published,preprint' | split: ',' %}
+{% for publication_group in publication_groups %}
+<section class="publications__section" aria-labelledby="{% if publication_group == 'published' %}published-papers{% else %}preprints{% endif %}">
+  <h3 class="publications__heading" id="{% if publication_group == 'published' %}published-papers{% else %}preprints{% endif %}">{% if publication_group == 'published' %}Published Papers{% else %}Preprints{% endif %}</h3>
+{% for year in publication_years %}
+  {% unless year == empty %}
+    {% assign max_authors = 0 %}
+    {% for post in publications %}
+      {% assign post_year = post.date | date: '%Y' %}
+      {% if post_year == year and post.authors.size > max_authors %}{% assign max_authors = post.authors.size %}{% endif %}
+    {% endfor %}
+    {% comment %}Author position ascending; the date-sorted input breaks ties newest first.{% endcomment %}
+    {% for author_position in (1..max_authors) %}
+      {% assign author_index = author_position | minus: 1 %}
+      {% for post in publications %}
+        {% assign post_year = post.date | date: '%Y' %}
+        {% if post_year == year %}
+          {% assign author_at_position = post.authors[author_index] %}
+          {% if author_at_position == 'Hengjie Zhu' or author_at_position == 'H. Zhu' %}
+            {% if publication_group == 'preprint' %}
+              {% if post.status == 'preprint' %}{% include publication-card.html %}{% endif %}
+            {% else %}
+              {% unless post.status == 'preprint' %}{% include publication-card.html %}{% endunless %}
+            {% endif %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+    {% comment %}Keep entries with missing or unrecognized author metadata visible at the end of their year.{% endcomment %}
+    {% for post in publications %}
+      {% assign post_year = post.date | date: '%Y' %}
+      {% if post_year == year %}
+        {% unless post.authors contains 'Hengjie Zhu' or post.authors contains 'H. Zhu' %}
+          {% if publication_group == 'preprint' %}
+            {% if post.status == 'preprint' %}{% include publication-card.html %}{% endif %}
+          {% else %}
+            {% unless post.status == 'preprint' %}{% include publication-card.html %}{% endunless %}
+          {% endif %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
   {% endunless %}
 {% endfor %}
 </section>
-<section class="publications__section" aria-labelledby="preprints">
-<h3 class="publications__heading" id="preprints">Preprints</h3>
-{% for post in publications %}
-  {% if post.status == 'preprint' %}
-    {% include publication-card.html %}
-  {% endif %}
 {% endfor %}
-</section>
 </section>
