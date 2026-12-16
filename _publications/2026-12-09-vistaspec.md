@@ -11,10 +11,10 @@ authors:
 - Weiping Wang
 short_title: VistaSpec
 research_area: Speculative Decoding
-thumbnail: https://raw.githubusercontent.com/Senmo996/VistaSpec-official-code/main/assets/figures/fig1-intro-teaser.png
-thumbnail_alt: 'VistaSpec overview: speculative decoding speedup erosion across long-horizon agent turns, and the compaction plus feature-rectification solution.'
-thumbnail_source: https://github.com/Senmo996/VistaSpec-official-code/blob/main/assets/figures/fig1-intro-teaser.png
-thumbnail_figure: 'Figure 1'
+thumbnail: https://raw.githubusercontent.com/Senmo996/VistaSpec-official-code/main/assets/figures/fig5-method-overview.png
+thumbnail_alt: 'VistaSpec method overview: visually gated feature rectification and turn-aware context compaction for lossless speculative decoding in long-horizon multimodal agents.'
+thumbnail_source: https://github.com/Senmo996/VistaSpec-official-code/blob/main/assets/figures/fig5-method-overview.png
+thumbnail_figure: 'Figure 2'
 collection: publications
 permalink: /publication/2026-12-09-vistaspec
 excerpt: 'VistaSpec prevents speculative decoding degradation in long-horizon multimodal agents through turn-aware context compaction of the drafter cache and visually gated feature rectification, achieving up to 5.79x lossless decode speedup.'
