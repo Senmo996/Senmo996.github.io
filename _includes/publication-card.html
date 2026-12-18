@@ -1,7 +1,7 @@
 {% assign first_author = post.authors | first %}
 {% assign publication_id = post.title | slugify %}
 <article class="publication-card" id="paper-{{ publication_id }}" data-publication-status="{% if post.status == 'preprint' %}preprint{% else %}published{% endif %}" data-first-author="{% if first_author == 'Hengjie Zhu' or first_author == 'H. Zhu' %}true{% else %}false{% endif %}" aria-labelledby="publication-{{ publication_id }}">
-  <div class="publication-card__media">
+  <div class="publication-card__media{% if post.extra_figure %} publication-card__media--stacked{% endif %}">
   <a class="publication-card__visual" href="{{ post.paperurl }}" aria-label="Read {{ post.title | escape }}">
     <span class="publication-card__badge{% if post.status == 'preprint' %} publication-card__badge--preprint{% endif %}">{% if post.status == 'preprint' %}arXiv {{ post.date | date: '%Y' }}{% else %}{{ post.venue }}{% endif %}</span>
     {% if post.thumbnail %}
