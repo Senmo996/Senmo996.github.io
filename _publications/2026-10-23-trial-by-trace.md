@@ -29,6 +29,8 @@ research_area: Agent Evaluation
 thumbnail: https://tracelite.ai/assets/report/overall-score-model-harness.webp
 thumbnail_alt: 'Trial by Trace teaser: overall scores for nine models and four harnesses, with Claude Code leading harnesses at 73.5%.'
 thumbnail_source: https://tracelite.ai/trial-by-trace.html
+extra_figure: https://tracelite.ai/assets/report/cost-performance-pareto.webp
+extra_figure_alt: 'Cost-performance Pareto frontier across model-harness configurations: overall score versus mean cost per run.'
 collection: publications
 permalink: /publication/2026-10-23-trial-by-trace
 excerpt: 'TraceTrial-Bench evaluates agent harness reliability separately from task success, combining mechanism-oriented tasks, execution traces, and multi-source evidence to support auditable failure attribution.'

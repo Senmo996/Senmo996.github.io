@@ -10,6 +10,9 @@
       <span class="publication-card__cover" aria-hidden="true"><span>{{ post.short_title }}</span><small>{{ post.research_area }}</small></span>
     {% endif %}
   </a>
+  {% if post.extra_figure %}
+    <img class="publication-card__image publication-card__image--extra" src="{{ post.extra_figure | relative_url }}" alt="{{ post.extra_figure_alt | escape }}" loading="lazy" decoding="async" width="800" height="320">
+  {% endif %}
   </div>
   <div class="publication-card__body">
     <h4 class="publication-card__title" id="publication-{{ publication_id }}"><a href="{{ post.paperurl }}">{{ post.title | escape }}</a></h4>
