@@ -26,10 +26,9 @@ authors:
 - Sicheng Zhou
 short_title: TraceTrial-Bench
 research_area: Agent Evaluation
-thumbnail: /images/publications/tracetrial-bench.png
-thumbnail_alt: 'TraceTrial-Bench overview: tasks, execution traces, separate agent and harness evaluation, and failure attribution.'
-thumbnail_source: https://arxiv.org/html/2610.32285v1/tracetrial-benchmark-main-v2.png
-thumbnail_figure: 'Figure 2'
+thumbnail: https://tracelite.ai/assets/report/background-cartoon.webp
+thumbnail_alt: 'Trial by Trace teaser: task outcomes can mislead, native model-harness interaction, and evidence-based evaluation separating agent and harness scores with failure attribution.'
+thumbnail_source: https://tracelite.ai/trial-by-trace.html
 collection: publications
 permalink: /publication/2026-10-23-trial-by-trace
 excerpt: 'TraceTrial-Bench evaluates agent harness reliability separately from task success, combining mechanism-oriented tasks, execution traces, and multi-source evidence to support auditable failure attribution.'
