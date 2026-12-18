@@ -43,4 +43,8 @@ citation: 'Zhiyong Cao, Hengjie Zhu, et al. 2026. Trial by Trace: Benchmarking A
 
 TraceTrial-Bench examines harness behavior through execution traces and external evidence. Its evaluation separates agent task outcomes from harness obligations, while mechanism chains support investigation of how harness failures relate to agent failures.
 
+![Cost-performance Pareto frontier across model-harness configurations: overall score versus mean cost per run.](https://tracelite.ai/assets/report/cost-performance-pareto.webp)
+
+*Cost-performance Pareto frontier across model–harness configurations.*
+
 [Paper](https://arxiv.org/pdf/2610.32285) · [arXiv](https://arxiv.org/abs/2610.32285) · [Code](https://github.com/TraceLite-AI/TraceTrial-Bench)
