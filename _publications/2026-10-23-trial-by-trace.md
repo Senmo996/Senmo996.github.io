@@ -26,8 +26,8 @@ authors:
 - Sicheng Zhou
 short_title: TraceTrial-Bench
 research_area: Agent Evaluation
-thumbnail: https://tracelite.ai/assets/report/background-cartoon.webp
-thumbnail_alt: 'Trial by Trace teaser: task outcomes can mislead, native model-harness interaction, and evidence-based evaluation separating agent and harness scores with failure attribution.'
+thumbnail: https://tracelite.ai/assets/report/overall-score-model-harness.webp
+thumbnail_alt: 'Trial by Trace teaser: overall scores for nine models and four harnesses, with Claude Code leading harnesses at 73.5%.'
 thumbnail_source: https://tracelite.ai/trial-by-trace.html
 collection: publications
 permalink: /publication/2026-10-23-trial-by-trace
