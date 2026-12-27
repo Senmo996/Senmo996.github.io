@@ -7,6 +7,7 @@ authors:
 short_title: Remote Sensing Classification
 research_area: Remote Sensing
 collection: publications
+published: false
 permalink: /publication/2023-05-01-remote-sensing
 excerpt: 'A comparison of deep learning models for remote sensing image land-cover classification and semantic segmentation on the WHDLD dataset.'
 date: 2023-05-01
