@@ -13,9 +13,9 @@ authors:
 - Weiping Wang
 short_title: AdaptiveEmbed
 research_area: Multimodal Retrieval
-thumbnail: https://arxiv.org/html/2608.25412v1/2608.25412v1/ICLR27_framework.png
+thumbnail: https://arxiv.org/html/2608.25412v1/ICLR27_framework.png
 thumbnail_alt: AdaptiveEmbed framework illustration
-thumbnail_source: https://arxiv.org/html/2608.25412v1/2608.25412v1/ICLR27_framework.png
+thumbnail_source: https://arxiv.org/html/2608.25412v1/ICLR27_framework.png
 collection: publications
 permalink: /publication/2026-08-26-adaptiveembed
 excerpt: 'AdaptiveEmbed learns sample-adaptive multi-vector representations for multimodal retrieval, allocating representation capacity per sample by retrieval utility.'
